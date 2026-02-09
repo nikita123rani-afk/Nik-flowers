@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nik Flowers | Bakersfield</title>
+  < meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fffaf5;
+      color: #000;
+    }
+    header {
+      background: #fff;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 2px solid #000;
+    }
+    header h1 {
+      color: #b11226;
+      margin: 0;
+    }
+    section {
+      padding: 30px;
+      text-align: center;
+    }
+    .btn {
+      background: #b11226;
+      color: #fff;
+      padding: 12px 20px;
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 15px;
+      border-radius: 5px;
+    }
+    footer {
+      background: #000;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Nik Flowers</h1>
+  <p>Fresh Decorative Flowers for Every Moment</p>
+</header>
+
+<section>
+  <h2>Welcome to Nik Flowers</h2>
+  <p>
+    We create beautiful flower arrangements for decoration purposes only.  
+    Delivery available all over the USA with limited options.
+  </p>
+  <p><strong>Prices:</strong> As per demand</p>
+  <a class="btn" href="tel:16618085397">Call or WhatsApp</a>
+</section>
+
+<section>
+  <h2>About Us</h2>
+  <p>
+    Nik Flowers is a home-based flower shop located in Bakersfield, California.  
+    We specialize in elegant decorative flowers for events and special occasions.
+  </p>
+</section>
+
+<section>
+  <h2>Our Services</h2>
+  <p>
+    Decorative flower bouquets<br>
+    Event decoration flowers<br>
+    Wedding flowers<br>
+    Custom flower arrangements
+  </p>
+  <p><strong>Note:</strong> Flowers are for decoration only. Few options available.</p>
+</section>
+
+<section>
+  <h2>Contact Us</h2>
+  <p>
+    Bakersfield, California<br>
+    Phone / WhatsApp: (661) 808-5397<br>
+    Delivery all over USA
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 Nik Flowers. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
